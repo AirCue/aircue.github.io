@@ -10,7 +10,7 @@ const AIRCUE_CONFIG = {
   links: {
     ie: {
       lava: "", // e.g. "https://lava.top/..."
-      bot: ""   // e.g. "https://t.me/YourIEBot?start=site"
+      bot: "https://t.me/irishradioalertsbot?start=site"
     },
     de: {
       lava: "", // e.g. "https://lava.top/..."
