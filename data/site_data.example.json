@@ -1,0 +1,75 @@
+{
+  "ie_todayfm": {
+    "season": "Christmas Cash Machine (Dec 23–30)",
+    "status": "live",
+    "days": [
+      {
+        "date": "2026-12-23",
+        "amount_eur": 35412.85,
+        "announced_time": "10:15 AM",
+        "call_outcome": "Won the Cash Machine!",
+        "caller_first_name": "Aoife",
+        "county": "Cork",
+        "note": "Answered within 3 rings after 3:00 PM with the exact cent amount."
+      },
+      {
+        "date": "2026-12-22",
+        "amount_eur": 24109.40,
+        "announced_time": "11:05 AM",
+        "call_outcome": "Didn't answer in time",
+        "caller_first_name": "Liam",
+        "county": "Galway",
+        "note": "Call rang out after 5 rings."
+      }
+    ]
+  },
+  "de_die_neue_1077": {
+    "season": "Winterwelle (Start: 4. Januar)",
+    "status": "live",
+    "days": [
+      {
+        "date": "2027-01-04",
+        "slots": [
+          {
+            "slot_time": "07:00 Uhr",
+            "name": "Melinda Mustermann",
+            "city": "Waibstadt",
+            "amount_eur": 489.50,
+            "reason": "Autoreparatur",
+            "status": "Rechnung bezahlt"
+          },
+          {
+            "slot_time": "12:00 Uhr",
+            "name": "Tobias Beispiel",
+            "city": "Stuttgart",
+            "amount_eur": 312.00,
+            "reason": "Stromnachzahlung",
+            "status": "Nicht rechtzeitig angerufen"
+          }
+        ]
+      }
+    ]
+  },
+  "us_z100": {
+    "season": "January Wave (Start: ~Jan 12)",
+    "status": "live",
+    "days": [
+      {
+        "date": "2027-01-12",
+        "weekday": "Tuesday",
+        "entries": [
+          {
+            "hour": "9 AM ET",
+            "keyword": "EXAMPLE",
+            "closed": true
+          },
+          {
+            "hour": "10 AM ET",
+            "keyword": "HIDDEN_IF_OPEN",
+            "closed": false
+          }
+        ]
+      }
+    ]
+  }
+}
