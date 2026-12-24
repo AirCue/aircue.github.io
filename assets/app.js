@@ -9,16 +9,19 @@ const AIRCUE_CONFIG = {
   // Leave empty while in test mode / pre-launch; fill with live URLs when ready.
   links: {
     ie: {
-      lava: "", // e.g. "https://lava.top/..."
-      bot: "https://t.me/irishradioalertsbot?start=site"
+      lava: "",    // e.g. "https://lava.top/..."
+      bot: "https://t.me/irishradioalertsbot?start=site",
+      channel: "https://t.me/AirCueIreland"
     },
     de: {
-      lava: "", // e.g. "https://lava.top/..."
-      bot: ""   // e.g. "https://t.me/YourDEBot?start=site"
+      lava: "",    // e.g. "https://lava.top/..."
+      bot: "",     // e.g. "https://t.me/YourDEBot?start=site"
+      channel: ""  // e.g. "https://t.me/YourDEChannel"
     },
     us: {
-      lava: "", // e.g. "https://lava.top/..."
-      bot: ""   // e.g. "https://discord.gg/..."
+      lava: "",    // e.g. "https://lava.top/..."
+      bot: "",     // e.g. "https://discord.gg/..."
+      channel: ""  // e.g. "https://t.me/YourUSChannel"
     }
   }
 };
