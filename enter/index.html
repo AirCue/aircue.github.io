@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Cash Machine by SMS · 57557 — AirCue</title>
+  <meta name="description" content="1-tap SMS entry for Today FM / GoLoud Cash Machine: text WIN (or your station keyword) to 57557 (€2.50) before 3:00 PM.">
+  <meta name="robots" content="noindex">
+  <!-- analytics placeholder -->
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f1115; color: #f5f6fa;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 24px; text-align: center;
+    }
+    .card { max-width: 480px; width: 100%; }
+    .badge {
+      display: inline-block; font-size: 13px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #ffcc4d; border: 1px solid #ffcc4d55;
+      border-radius: 999px; padding: 6px 14px; margin-bottom: 22px;
+    }
+    h1 { font-size: 26px; line-height: 1.25; margin-bottom: 10px; }
+    .kw-line { font-size: 17px; color: #b8bdc9; margin-bottom: 30px; }
+    .kw-line code {
+      font-size: 22px; color: #ffcc4d; background: #1a1e26;
+      border-radius: 8px; padding: 2px 10px;
+    }
+    a.btn-sms {
+      display: block; font-size: 22px; font-weight: 700; text-decoration: none;
+      color: #0f1115; background: #ffcc4d; border-radius: 16px;
+      padding: 20px 24px; margin-bottom: 18px;
+    }
+    a.btn-sms:active { background: #e6b23a; }
+    .hint { font-size: 14px; color: #8a90a0; line-height: 1.55; }
+    .hint strong { color: #b8bdc9; }
+    .back { display: inline-block; margin-top: 26px; font-size: 14px; color: #8a90a0; }
+  </style>
+</head>
+<body data-page="enter-sms">
+  <main class="card">
+    <span class="badge">Cash Machine · 57557 · €2.50</span>
+    <h1 id="title">Enter by SMS</h1>
+    <p class="kw-line">Text <code id="kw-code">WIN</code> to <strong>57557</strong> before 3:00 PM</p>
+    <a class="btn-sms" id="sms-btn" href="sms:57557?&amp;body=WIN">Open Messages (57557 · WIN)</a>
+    <p class="hint">
+      <strong>Android:</strong> the first time your phone may ask
+      <strong>«Allow Premium SMS»</strong> — tap Allow to send the entry text.<br>
+      <strong>iPhone:</strong> Messages opens with the text ready — just press Send.
+    </p>
+    <a class="back" href="/ie/todayfm/">← AirCue · Ireland</a>
+  </main>
+  <script>
+    // Белый список ключевых слов станций GoLoud (T-079 §B): ?kw=PLAY и т.п.
+    var ALLOWED = ["WIN", "PLAY", "SPIN", "RED", "BEAT", "CASH"];
+    var params = new URLSearchParams(window.location.search);
+    var kw = (params.get("kw") || "WIN").toUpperCase().trim();
+    if (ALLOWED.indexOf(kw) === -1) kw = "WIN";
+    var smsUrl = "sms:57557?&body=" + encodeURIComponent(kw);
+    document.getElementById("kw-code").textContent = kw;
+    document.getElementById("title").textContent = "Enter " + kw + " by SMS";
+    var btn = document.getElementById("sms-btn");
+    btn.href = smsUrl;
+    btn.textContent = "Open Messages (57557 · " + kw + ")";
+    // Автозапуск sms: (отложенно, чтобы ручная кнопка уже была видна).
+    window.setTimeout(function () { window.location.href = smsUrl; }, 600);
+  </script>
+</body>
+</html>
