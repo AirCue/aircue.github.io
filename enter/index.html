@@ -66,7 +66,7 @@
     <a class="back" href="/ie/">← AirCue · Ireland</a>
   </main>
   <script>
-    // Белый список ключевых слов станций GoLoud (T-079 §B): ?kw=PLAY и т.п.
+    // Whitelist of GoLoud station keywords (T-079 addendum): ?kw=PLAY etc.
     var ALLOWED = ["WIN", "PLAY", "OTB", "CASH", "SPIN", "RED", "BEAT", "YES"];
     var params = new URLSearchParams(window.location.search);
     var kw = (params.get("kw") || "WIN").toUpperCase().trim();
