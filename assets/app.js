@@ -9,7 +9,7 @@ const AIRCUE_CONFIG = {
   // Leave empty while in test mode / pre-launch; fill with live URLs when ready.
   links: {
     ie: {
-      lava: "",    // e.g. "https://lava.top/..."
+      lava: "https://app.lava.top/products/816cf7ba-50dc-40e2-866e-17564b55414b/fbaf4cd8-180b-402a-8e18-93b4bc3062f0",
       bot: "https://t.me/irishradioalertsbot?start=site",
       channel: "https://t.me/AirCueIreland"
     },
