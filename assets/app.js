@@ -126,6 +126,7 @@ function maskGermanName(rawName) {
  */
 const ALLOWED_IE_OUTCOMES = new Set([
   "Won the Cash Machine!",
+  "No call logged",
   "Wrong amount",
   "Didn't answer in time",
   "Voicemail"

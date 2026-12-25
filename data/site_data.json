@@ -1,17 +1,25 @@
 {
+  "generated_at": "2026-12-25T10:07:38+00:00",
+  "station": "ie_todayfm",
+  "tz": "Europe/Dublin",
   "ie_todayfm": {
-    "season": "Christmas Cash Machine (Dec 23–30)",
+    "season": "Cash Machine",
     "status": "live",
-    "days": []
-  },
-  "de_die_neue_1077": {
-    "season": "Winterwelle (Start: 4. Januar)",
-    "status": "prelaunch",
-    "days": []
-  },
-  "us_z100": {
-    "season": "January Wave (Start: ~Jan 12)",
-    "status": "prelaunch",
-    "days": []
+    "days": [
+      {
+        "date": "2026-12-24",
+        "amount_eur": 103000.0,
+        "announced_time": "12:03 PM",
+        "call_outcome": "No call logged"
+      },
+      {
+        "date": "2026-12-23",
+        "amount_eur": 100000.0,
+        "announced_time": "06:18 AM",
+        "call_outcome": "Won the Cash Machine!",
+        "caller_first_name": "Barry",
+        "county": "Longford"
+      }
+    ]
   }
 }
